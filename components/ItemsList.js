@@ -27,8 +27,7 @@ export default function ItemsList(props) {
       );
 }
 */
-
-
+/*
 export default function ItemsList(props) {
 
   const [selectedId, setSelectedId] = useState();
@@ -63,7 +62,7 @@ export default function ItemsList(props) {
           </View>
       );
 }
-
+*/
 const styles = StyleSheet.create({
   container: {
     flex: 1,
